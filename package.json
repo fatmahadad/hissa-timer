@@ -1,0 +1,11 @@
+{
+  "name": "hissa-timer",
+  "version": "1.0.0",
+  "description": "A study timer that logs every session and keeps the statistics.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
